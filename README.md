@@ -1,23 +1,21 @@
 # vr-megane-bbeam
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A VR experience showcasing the Sundome Fukui building.
+サンドーム福井
 
-## Demo
-The demo is available at [https://code4fukui.github.io/vr-megane-bbeam/](https://code4fukui.github.io/vr-megane-bbeam/).
+**Live demo**: https://code4fukui.github.io/vr-megane-bbeam/
 
-## Features
-- Ability to teleport and scale the virtual environment
-- Supports Oculus Touch controls
+## Technology Stack
 
-## Usage
-To run the project locally:
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/code4fukui/vr-megane-bbeam.git
-   ```
-2. Open the `index.html` file in a web browser.
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-megane-bbeam/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
